@@ -23,20 +23,20 @@
 
 .section-grid {
   display: grid;
-  grid-template-columns: repeat(12,  1fr);
+  grid-template-columns: repeat(12, 1fr);
   gap: 10px;
 }
 
-.section-grid > * {
+.section-grid>* {
   grid-column: 1 / -1;
 }
 
-.main > section:first-child {
+.main>section:first-child {
   padding-top: 2em;
 }
 
-@media (width >= 600px) {
-  .main > section:first-child {
+@media (width >=600px) {
+  .main>section:first-child {
     padding-top: 3em;
   }
 }
@@ -44,7 +44,7 @@
 /* LAYOUT - Global Header */
 .global-nav {
   display: grid;
-  grid-template-columns:  2em 1fr 2em;
+  grid-template-columns: 2em 1fr 2em;
   grid-template-rows: 2em;
   grid-template-areas: "hamburguer logo ."
 }
@@ -54,20 +54,20 @@
 }
 
 .global-nav__logo {
-   grid-area: logo;
-   position: relative;
-   justify-self: center;
-   height: 65px;
-   width:  180px;
+  grid-area: logo;
+  position: relative;
+  justify-self: center;
+  height: 65px;
+  width: 180px;
 }
 
 .global-nav__links {
-   grid-area: links;
-   display: none;
+  grid-area: links;
+  display: none;
 }
 
-@media (width >= 600px){
-  .global-nav{
+@media (width >=600px) {
+  .global-nav {
     grid-template-columns: min-content 1fr;
     grid-template-areas: "logo links";
   }
@@ -80,7 +80,7 @@
     display: none;
   }
 
-  .global-nav__logo{
+  .global-nav__logo {
     height: 90px;
     width: 250px;
   }
@@ -92,35 +92,36 @@
   display: grid;
   gap: 2em;
   grid-template-areas: "copyright"
-                                      "links";
+    "links";
 }
 
 .global-footer__copyright {
   grid-area: copyright;
 }
+
 .global-footer_links {
   grid-area: links
 }
 
 /*  Changes copyright at the bottom*/
-@media(width >= 600px){
+@media(width >=600px) {
   .global-footer__grid {
     grid-template-areas: "links"
-                                     "copyright";
+      "copyright";
   }
 }
 
 
 /* LAYOUT - about Page */
 
-@media (width >= 600px ) {
+@media (width >=600px) {
   .about-story__image {
     grid-column: 7 / 13;
   }
 
   .about-story__text {
     grid-column: 1 / 6;
-    grid-row:  2 / 3;
+    grid-row: 2 / 3;
   }
 
   .about-shop__image {
@@ -130,4 +131,43 @@
   .about-shop__text {
     grid-column: 8 /13;
   }
+}
+
+/* LAYOUT - Visit Us Page */
+
+.about-us__image-small-1,
+.about-us__image-small-2 {
+  grid-column: span 6;
+}
+
+@media (width >=600px) {
+  .about-us__image-large-1 {
+    grid-row: 2 / 3;
+    grid-column: 1 / 9;
+
+  }
+
+  .about-us__image-small-1 {
+    grid-row: 2 / 3;
+    grid-column: 9 / 13;
+  }
+
+  .about-us__address {
+    grid-column-start: 2;
+    grid-column-end: span 4;
+  }
+
+  .about-us__hours {
+    grid-column-start: span 4;
+    grid-column-end: 12;
+  }
+
+  .about-us__image-small-2 {
+    grid-column: span 4;
+  }
+
+  .about-us__image-large-2 {
+    grid-column: span 8;
+  }
+
 }
