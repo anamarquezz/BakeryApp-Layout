@@ -31,3 +31,23 @@
   grid-column: 1 / -1;
 }
 
+/* LAYOUT - about Page */
+
+@media (width >= 600px ) {
+  .about-story__image {
+    grid-column: 7 / 13;
+  }
+
+  .about-story__text {
+    grid-column: 1 / 6;
+    grid-row:  2 / 3;
+  }
+
+  .about-shop__image {
+    grid-column: 1 / 7;
+  }
+
+  .about-shop__text {
+    grid-column: 8 /13;
+  }
+}
