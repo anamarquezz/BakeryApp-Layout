@@ -31,6 +31,86 @@
   grid-column: 1 / -1;
 }
 
+.main > section:first-child {
+  padding-top: 2em;
+}
+
+@media (width >= 600px) {
+  .main > section:first-child {
+    padding-top: 3em;
+  }
+}
+
+/* LAYOUT - Global Header */
+.global-nav {
+  display: grid;
+  grid-template-columns:  2em 1fr 2em;
+  grid-template-rows: 2em;
+  grid-template-areas: "hamburguer logo ."
+}
+
+.global-nav__hamburguer-button {
+  grid-area: hamburguer;
+}
+
+.global-nav__logo {
+   grid-area: logo;
+   position: relative;
+   justify-self: center;
+   height: 65px;
+   width:  180px;
+}
+
+.global-nav__links {
+   grid-area: links;
+   display: none;
+}
+
+@media (width >= 600px){
+  .global-nav{
+    grid-template-columns: min-content 1fr;
+    grid-template-areas: "logo links";
+  }
+
+  .global-nav__links {
+    display: block;
+  }
+
+  .global-nav__hamburguer-button {
+    display: none;
+  }
+
+  .global-nav__logo{
+    height: 90px;
+    width: 250px;
+  }
+}
+
+/* LAYOUT - Global Footer */
+
+.global-footer__grid {
+  display: grid;
+  gap: 2em;
+  grid-template-areas: "copyright"
+                                      "links";
+}
+
+.global-footer__copyright {
+  grid-area: copyright;
+}
+.global-footer_links {
+  grid-area: links
+}
+
+/*  Changes copyright at the bottom*/
+@media(width >= 600px){
+  .global-footer__grid {
+    grid-template-areas: "links"
+                                     "copyright";
+  }
+}
+
+
 /* LAYOUT - about Page */
 
 @media (width >= 600px ) {
