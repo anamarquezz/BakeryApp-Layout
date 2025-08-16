@@ -253,6 +253,30 @@ home-bisit__image {
   }
 }
 
+/* LAYOUT - Pies Page*/
+.pies-list > .section-grid {
+  grid-auto-rows: 10em;
+}
+
+@media (width >= 450px){
+  .pies-list > .section-grid {
+    grid-auto-rows: 25em;
+  }
+  .pie {
+    grid-column: span 6;
+  }
+}
+
+
+@media (width >= 650px) {
+  .pie {
+    grid-column: span 4;
+  }
+  
+}
+
+
+
 /* LAYOUT - Visit Us Page */
 
 .about-us__image-small-1,
