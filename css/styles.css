@@ -41,16 +41,18 @@
   }
 }
 
+
 /* LAYOUT - Global Header */
+
 .global-nav {
   display: grid;
   grid-template-columns: 2em 1fr 2em;
   grid-template-rows: 2em;
-  grid-template-areas: "hamburguer logo ."
+  grid-template-areas: "hamburger logo .";
 }
 
 .global-nav__hamburger-button {
-  grid-area: hamburguer;
+  grid-area: hamburger;
 }
 
 .global-nav__logo {
@@ -66,25 +68,26 @@
   display: none;
 }
 
-@media (width >=600px) {
+@media (width >= 600px) {
   .global-nav {
-    grid-template-columns: min-content 1fr;
-    grid-template-areas: "logo links";
+      grid-template-columns: min-content 1fr;
+      grid-template-areas: "logo links";
   }
 
   .global-nav__links {
-    display: block;
+      display: block;
   }
 
-  .global-nav__hamburguer-button {
-    display: none;
+  .global-nav__hamburger-button {
+      display: none;
   }
 
   .global-nav__logo {
-    height: 90px;
-    width: 250px;
+      height: 90px;
+      width: 250px;
   }
 }
+
 
 /* LAYOUT - Global Footer */
 
@@ -333,14 +336,80 @@ p {
   margin-bottom: 1rem;
 }
 
+li a {
+  color: white;
+  text-decoration: none;
+  font-family: avory-i-latin, sans-serif;
+}
+
+/* COMPONENTS */
+
 img {
   max-width: 100%;
 }
+
+/* COMPONENTS */
 
 .page-heading {
   background: #ebebeb;
 }
 
+/* COMPONENTS - GLOBAL HEADER */
+
+.global-header {
+  background: #003531;
+}
+
+.global-nav__logo img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.global-nav__links ul {
+  display: flex;
+  justify-content: end;
+  gap: 1.5em;
+}
+
+
+.global-nav__links {
+  margin: auto 0;
+}
+
+.global-nav__links a {
+  color: white;
+  text-decoration: none;
+  font-family: avory-i-latin, sans-serif;
+}
+
+
+
+
+/* COMPONENTS - GLOBAL FOOTER */
+
+.global-footer {
+  background: #000;
+}
+
+.global-footer__copyright {
+  margin: 0 auto;
+  color: white;
+}
+
+.global-footer__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+}
+
+@media (width >= 600px) {
+  .global-footer__links {
+      flex-direction: row;
+      justify-content: center;
+      gap: 4rem;
+  }
+}
 
 /* COMPONENTS - ABOUT PAGE */
 
