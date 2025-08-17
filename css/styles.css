@@ -416,3 +416,47 @@ img {
 .about-shop {
   background: #ebebeb;
 }
+
+
+/* COMPONENTS - VISIT US PAGE */
+
+.about-us__text {
+  margin: 0 auto;
+}
+
+.about-us img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-us__address,
+.about-us__hours {
+  container: about-us-card / inline-size;
+  background: #ebebeb;
+}
+
+.about-us-card__flex {
+  display: flex;
+  padding: 1em;
+}
+
+.about-us-card__flex h3 {
+  flex-basis: 50%;
+}
+
+.about-us-card__flex p {
+  margin-bottom: 0;
+}
+
+@container about-us-card (width < 275px) {
+  .about-us-card__flex {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+  }
+}
+
+
+
+
+
